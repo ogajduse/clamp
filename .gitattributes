@@ -1,0 +1,9 @@
+# Exclude development and CI files from gem distribution
+.autotest export-ignore
+.editorconfig export-ignore
+.github export-ignore
+.gitignore export-ignore
+.rspec export-ignore
+.rubocop.yml export-ignore
+CODEOWNERS export-ignore
+Guardfile export-ignore
